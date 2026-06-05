@@ -30,7 +30,7 @@ PHP 8.2 (strict types) · MySQL 8 (stored procedures) · vanilla JavaScript · S
 
 ## Status
 
-Live and serving the Asheville–Hendersonville corridor at **[neighborhoodtools.org](https://neighborhoodtools.org)**. Source is private.
+Live demo and will serve the Asheville–Hendersonville corridor at **[neighborhoodtools.org](https://neighborhoodtools.org)**. Source is private.
 
 ## Want something like this?
 
